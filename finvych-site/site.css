@@ -155,6 +155,55 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 footer .logo{color:var(--ink);font-size:16px}
 footer .logo svg{width:28px;height:28px}
 
+/* камера в дзвінку (12.12.2026) */
+.camw{display:grid;gap:44px}
+.ticks{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
+.ticks li{display:flex;gap:14px;align-items:flex-start;font-size:16px;color:var(--ink-2)}
+.ticks li>span{flex:none;width:30px;height:30px;border-radius:50%;background:var(--y);display:grid;place-items:center;margin-top:1px}
+.ticks li svg{width:15px;height:15px;stroke:var(--ink);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ticks b{display:block;color:var(--ink);font-size:17px;margin-bottom:1px}
+.camstage{position:relative;display:flex;justify-content:center;padding-top:8px}
+.vf{position:relative;aspect-ratio:780/1592;border-radius:38px;overflow:hidden;background:#2B261F}
+.shelf{position:absolute;inset:-20px;filter:blur(7px);background:
+ radial-gradient(60px 46px at 18% 20%,#C2410C 60%,transparent 62%),radial-gradient(52px 40px at 52% 18%,#1E6F5C 60%,transparent 62%),radial-gradient(56px 44px at 84% 21%,#E7C35A 60%,transparent 62%),
+ radial-gradient(58px 44px at 14% 72%,#7C3AED 60%,transparent 62%),radial-gradient(54px 42px at 50% 76%,#B91C1C 60%,transparent 62%),radial-gradient(60px 46px at 86% 73%,#0E7490 60%,transparent 62%),
+ linear-gradient(180deg,#3A3228 0 33%,#1D1914 33% 36%,#4A4034 36% 64%,#1D1914 64% 67%,#3A3228 67%)}
+.vf::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 22%,rgba(0,0,0,0) 62%,rgba(0,0,0,.5))}
+.cbar{position:absolute;z-index:2;top:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;background:rgba(22,24,29,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.cbar i{width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 0 3px rgba(52,211,153,.25)}
+.aim{position:absolute;z-index:2;left:13%;right:13%;top:31%;padding:16px;
+ background:linear-gradient(#fff,#fff) 0 0/22px 3px,linear-gradient(#fff,#fff) 0 0/3px 22px,linear-gradient(#fff,#fff) 100% 0/22px 3px,linear-gradient(#fff,#fff) 100% 0/3px 22px,
+ linear-gradient(#fff,#fff) 0 100%/22px 3px,linear-gradient(#fff,#fff) 0 100%/3px 22px,linear-gradient(#fff,#fff) 100% 100%/22px 3px,linear-gradient(#fff,#fff) 100% 100%/3px 22px;background-repeat:no-repeat}
+.ptag{background:#FFE14D;color:#16181D;border-radius:8px;padding:10px 12px 8px;display:grid;grid-template-columns:1fr auto;gap:2px 8px;box-shadow:0 14px 28px -12px rgba(0,0,0,.6);transform:rotate(-2deg)}
+.ptag .pn{grid-column:1/-1;font-size:11.5px;font-weight:600;line-height:1.2}
+.ptag .pact{align-self:center;justify-self:start;background:#D7263D;color:#fff;font-size:10px;font-weight:700;border-radius:5px;padding:2px 6px;text-transform:uppercase;letter-spacing:.04em}
+.ptag .pold{grid-column:1;font-size:12px;text-decoration:line-through;color:#6B5B12}
+.ptag .pnew{grid-column:2;grid-row:2/4;align-self:end;font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.ptag .pnew small{font-size:16px;margin-left:2px}
+.cart{position:absolute;z-index:2;right:14px;top:62%;display:flex;align-items:center;gap:6px;background:rgba(22,24,29,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font-size:12px;font-weight:600;border-radius:12px;padding:7px 10px}
+.cart svg{width:15px;height:15px;fill:none;stroke:var(--y);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cbub{position:absolute;z-index:2;left:12px;right:12px;bottom:18px;display:flex;align-items:flex-end;gap:8px}
+.cbub .cav{flex:none;width:46px;height:46px;border-radius:14px;background:var(--surface);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.cbub .cav svg{width:40px;height:40px}
+.cbub p{background:var(--surface);border-radius:18px 18px 18px 6px;padding:10px 12px;font-size:13px;line-height:1.35;box-shadow:0 18px 36px -18px rgba(0,0,0,.6)}
+.camtag{display:none;top:14%;right:max(0px,calc(50% - 262px))}
+/* тарифи з цінами */
+.plan{position:relative}
+.plan .pr{margin-top:10px;font-size:34px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.plan .pr span{font-size:15px;font-weight:500;letter-spacing:0;color:var(--ink-3);margin-left:4px}
+.plan.dk .pr{color:var(--y)}
+.plan.dk .pr span{color:#9AA0AA}
+.plan .best{position:absolute;top:22px;right:22px;background:var(--y);color:var(--ink);font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
+.pnote{margin-top:16px;font-size:14px;color:var(--ink-3);max-width:44em}
+.step .st.m{background:var(--ink);color:#fff}
+.x{}
+@media (min-width:640px){.camtag{display:block}}
+@media (min-width:900px){
+ .camw{grid-template-columns:1fr .9fr;align-items:center}
+ .plans.p4{grid-template-columns:repeat(4,1fr)}
+ .road.r3{grid-template-columns:repeat(3,1fr)}
+}
+
 @media (min-width:640px){
  .grid.g3{grid-template-columns:repeat(3,1fr)}
  .grid.g2,.plans,.road{grid-template-columns:1fr 1fr}
