@@ -190,6 +190,13 @@ footer{padding:40px 0 48px;font-size:14px;color:var(--ink3);border-top:1px solid
 footer .wrap{display:grid;gap:18px}
 footer .fl{display:flex;flex-wrap:wrap;gap:8px 22px}
 footer a{color:var(--ink2);text-decoration:none}
+footer a:hover{color:#fff}
+footer .fop{grid-column:1/-1;font-size:13px;color:var(--ink3)}
+.who{display:grid;gap:18px;margin-top:28px}
+.who .wn{display:block;font-size:22px;letter-spacing:-.02em}
+.who .wr{color:var(--ink2);font-size:15px}
+.hvid{margin-top:26px;max-width:340px;border-radius:22px;overflow:hidden;border:1px solid var(--line2)}
+.hvid video{display:block;width:100%;height:auto}
 footer .logo{color:#fff;font-size:16px}
 footer .logo svg{width:28px;height:28px}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
