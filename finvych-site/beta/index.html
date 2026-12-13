@@ -77,7 +77,7 @@ footer{color:#7E848F;font-size:14px;padding:0 0 30px}
  <div><label class="q" for="why">Чому хочеш у бету <small>(необов'язково)</small></label><textarea id="why" name="why" maxlength="500"></textarea></div>
  <div class="hp" aria-hidden="true"><label>Сайт<input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
  <label class="ok"><input type="checkbox" name="consent" id="consent"><span>Даю згоду на обробку моїх персональних даних з цієї анкети (ім'я, контакт, вік, місто, відповіді), щоб відібрати учасників бети і зв'язатися зі мною. Детальніше в <a href="../privacy/#beta">політиці конфіденційності</a>.</span></label>
- <label class="ok"><input type="checkbox" name="consent_train" id="consent_train"><span>Розумію, що це тестування: якщо мене оберуть, мої переписки з Шішовичем і текст розмов у дзвінках команда ФінВича переглядатиме і використовуватиме для навчання й покращення Шішовича. Перед цим прибираємо ім'я, контакти й інші дані, за якими мене можна впізнати. Згоду можна відкликати, написавши на hello@finvych.com.</span></label>
+ <label class="ok"><input type="checkbox" name="consent_train" id="consent_train"><span><b>За бажанням:</b> якщо мене оберуть, мої переписки з Шішовичем і текст розмов у дзвінках команда ФінВича переглядатиме і використовуватиме для навчання й покращення Шішовича. Перед цим прибираємо ім'я, контакти й інші дані, за якими мене можна впізнати. Згоду можна відкликати, написавши на hello@finvych.com.</span></label>
  <p class="err" id="err" role="alert"></p>
  <button type="submit" id="go">Надіслати заявку</button>
 </form>
@@ -99,7 +99,6 @@ f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';
  if(!/^@[A-Za-z][A-Za-z0-9_]{4,31}$/.test(d.contact)&&!/^\+?[0-9][0-9 ()-]{8,18}$/.test(d.contact))return fail('Напиши свій Telegram-нік, наприклад @olya_k (або номер, прив\'язаний до Telegram)',$('contact'));
  if(!d.age)return fail('Обери вік');if(!d.phone_os)return fail('Обери, який у тебе телефон');
  if(!d.consent)return fail('Постав галочку згоди на обробку даних',$('consent'));
- if(!d.consent_train)return fail('Постав другу галочку: без неї взяти в тестування не зможемо',$('consent_train'));
  go.disabled=true;go.textContent='Надсилаю…';
  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return[r.status,j]})})
  .then(function(x){if(x[1]&&x[1].ok){f.style.display='none';document.getElementById('done').style.display='block';window.scrollTo(0,0);return}
