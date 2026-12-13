@@ -21,6 +21,10 @@ h1{font-size:30px;line-height:1.15;margin:18px 0 10px;letter-spacing:-.02em}h1 s
 .lead{color:#B4B9C2;margin:0 0 22px}
 .what{background:#171A20;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:16px 18px;margin:0 0 22px}
 .what ul{margin:6px 0 0;padding-left:20px;color:#B4B9C2}.what li{margin:4px 0}.what b{color:#F4F5F7}
+.sh{font-size:22px;margin:4px 0 12px}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;-webkit-overflow-scrolling:touch}
+.shots img{flex:none;width:72%;max-width:300px;height:auto;border-radius:22px;border:1px solid rgba(255,255,255,.14);scroll-snap-align:start;background:#fff}
+.cap{color:#7E848F;font-size:14px;margin:8px 0 26px}
 form{display:grid;gap:18px;margin-bottom:40px}
 label.q{display:block;font-weight:600;margin-bottom:8px}label.q small{color:#7E848F;font-weight:400}
 input[type=text],textarea{width:100%;background:#171A20;border:1px solid rgba(255,255,255,.14);border-radius:14px;color:#F4F5F7;font:inherit;padding:13px 14px;outline:none}
@@ -34,6 +38,7 @@ input[type=text]:focus,textarea:focus{border-color:#FFC93C}textarea{min-height:9
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 button{background:#FFC93C;color:#111;border:0;border-radius:999px;font:600 17px system-ui,-apple-system,sans-serif;min-height:54px;cursor:pointer}
 button[disabled]{opacity:.6}
+.hint{color:#7E848F;font-size:14px;margin:6px 2px 0}
 .err{color:#ff8a7a;font-size:15px;min-height:1px}
 .done{display:none;background:#171A20;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px 18px;margin:10px 0 40px}
 .done h2{margin:0 0 8px;font-size:24px}.done p{color:#B4B9C2;margin:0}
@@ -44,14 +49,23 @@ footer{color:#7E848F;font-size:14px;padding:0 0 30px}
 <header><div class="w"><a href="../">ФінВич</a></div></header>
 <main class="w">
 <h1>Стань першим, хто <span>подзвонить Шішовичу</span></h1>
-<p class="lead">Набираємо невелику закриту групу тестувальників на iPhone. Заповни заявку за хвилину: якщо тебе оберемо, напишемо й надішлемо запрошення.</p>
+<p class="lead">Набираємо невелику закриту групу тестувальників на iPhone. Заповни заявку за хвилину: якщо тебе оберемо, напишемо в Telegram і надішлемо запрошення.</p>
 <div class="what"><b>Що буде в беті</b><ul>
 <li>облік витрат текстом, голосом, фото чека;</li>
 <li>живий дзвінок Шішовичу і камера в магазині: наводиш на цінник, він каже, чи вистачить;</li>
+<li>закрита Telegram-група тестувальників: пишеш, що бісить і що подобається, і ми це правимо;</li>
 <li>до кінця грудня всі можливості безкоштовно.</li></ul></div>
+<h2 class="sh">Як Шішович коментує витрати</h2>
+<div class="shots">
+ <img src="../img/beta-chat1.webp" width="540" height="1102" alt="Чат: таксі 280, проспав. Шішович: будильник виконав свою роботу гірше за таксиста" loading="lazy">
+ <img src="../img/beta-chat2.webp" width="540" height="1102" alt="Чат: ще один стрімінг і лотерейка, Шішович коментує" loading="lazy">
+ <img src="../img/beta-chat3.webp" width="540" height="1102" alt="Чат: доставка суші й енергетики, Шішович коментує і показує ліміт" loading="lazy">
+</div>
+<p class="cap">Справжні відповіді Шішовича. Гортай вбік →</p>
 <form id="f" novalidate>
  <div><label class="q" for="name">Як тебе звати</label><input type="text" id="name" name="name" maxlength="60" autocomplete="given-name" required></div>
- <div><label class="q" for="contact">Telegram або телефон <small>(щоб написати тобі)</small></label><input type="text" id="contact" name="contact" maxlength="80" placeholder="@нік або +380…" autocomplete="tel" required></div>
+ <div><label class="q" for="contact">Твій Telegram <small>(нік, через нього додамо в групу тестувальників)</small></label><input type="text" id="contact" name="contact" maxlength="80" placeholder="@нік" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+  <p class="hint">Нік видно в Telegram: Налаштування, під твоїм ім'ям. Якщо ніку немає, напиши номер, прив'язаний до Telegram.</p></div>
  <div><label class="q">Скільки тобі років</label><div class="chips" role="radiogroup">
   <label><input type="radio" name="age" value="16-24"><span>16–24</span></label><label><input type="radio" name="age" value="25-34"><span>25–34</span></label>
   <label><input type="radio" name="age" value="35-44"><span>35–44</span></label><label><input type="radio" name="age" value="45+"><span>45+</span></label></div></div>
@@ -61,10 +75,10 @@ footer{color:#7E848F;font-size:14px;padding:0 0 30px}
  <div><label class="q" for="city">Місто <small>(необов'язково)</small></label><input type="text" id="city" name="city" maxlength="60"></div>
  <div><label class="q">Як зараз ведеш облік витрат</label><div class="chips" role="radiogroup">
   <label><input type="radio" name="tracking" value="none"><span>Ніяк</span></label><label><input type="radio" name="tracking" value="head"><span>У голові</span></label>
-  <label><input type="radio" name="tracking" value="notes"><span>Нотатки чи Excel</span></label><label><input type="radio" name="tracking" value="app"><span>Інший застосунок</span></label>
+  <label><input type="radio" name="tracking" value="paper"><span>У зошиті</span></label><label><input type="radio" name="tracking" value="notes"><span>Нотатки чи Excel</span></label><label><input type="radio" name="tracking" value="app"><span>Інший застосунок</span></label>
   <label><input type="radio" name="tracking" value="bank"><span>Дивлюсь у банку</span></label></div></div>
  <div><label class="q">Що найцікавіше спробувати <small>(можна кілька)</small></label><div class="chips">
-  <label><input type="checkbox" name="interest" value="track"><span>Облік</span></label><label><input type="checkbox" name="interest" value="chat"><span>Шішович у чаті</span></label>
+  <label><input type="checkbox" name="interest" value="track"><span>Облік</span></label><label><input type="checkbox" name="interest" value="chat"><span>Шішович у чаті</span></label><label><input type="checkbox" name="interest" value="adult"><span>Шішович 18+</span></label>
   <label><input type="checkbox" name="interest" value="call"><span>Дзвінок</span></label><label><input type="checkbox" name="interest" value="camera"><span>Камера в магазині</span></label>
   <label><input type="checkbox" name="interest" value="save"><span>Накопичення</span></label></div></div>
  <div><label class="q" for="why">Чому хочеш у бету <small>(необов'язково)</small></label><textarea id="why" name="why" maxlength="500"></textarea></div>
@@ -74,7 +88,7 @@ footer{color:#7E848F;font-size:14px;padding:0 0 30px}
  <p class="err" id="err" role="alert"></p>
  <button type="submit" id="go">Надіслати заявку</button>
 </form>
-<div class="done" id="done" role="status"><h2>Заявку отримали 🙌</h2><p>Якщо тебе оберемо в першу групу, напишемо найближчими днями й надішлемо запрошення в TestFlight. Дякуємо!</p></div>
+<div class="done" id="done" role="status"><h2>Заявку отримали 🙌</h2><p>Якщо тебе оберемо в першу групу, напишемо в Telegram найближчими днями, додамо в групу тестувальників і надішлемо запрошення в TestFlight. Дякуємо!</p></div>
 </main>
 <footer><div class="w">ФінВич · <a href="mailto:hello@finvych.com">hello@finvych.com</a></div></footer>
 <script>
@@ -88,7 +102,8 @@ f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';
   tracking:v('tracking'),interest:[].map.call(f.querySelectorAll('[name=interest]:checked'),function(x){return x.value}),
   why:$('why').value.trim(),consent:$('consent').checked,consent_train:$('consent_train').checked,site:f.querySelector('[name=site]').value,src:src};
  if(!d.name)return fail('Напиши, як тебе звати',$('name'));
- if(d.contact.length<3)return fail('Залиш Telegram або телефон, щоб ми могли написати',$('contact'));
+ d.contact=d.contact.replace(/^(https?:\/\/)?(www\.)?(t\.me|telegram\.me)\//i,'@').replace(/\s+/g,'');if(/^[A-Za-z][A-Za-z0-9_]{4,31}$/.test(d.contact))d.contact='@'+d.contact;
+ if(!/^@[A-Za-z][A-Za-z0-9_]{4,31}$/.test(d.contact)&&!/^\+?[0-9][0-9 ()-]{8,18}$/.test(d.contact))return fail('Напиши свій Telegram-нік, наприклад @olya_k (або номер, прив\'язаний до Telegram)',$('contact'));
  if(!d.age)return fail('Обери вік');if(!d.phone_os)return fail('Обери, який у тебе телефон');
  if(!d.consent)return fail('Постав галочку згоди на обробку даних',$('consent'));
  if(!d.consent_train)return fail('Постав другу галочку: без неї взяти в тестування не зможемо',$('consent_train'));
