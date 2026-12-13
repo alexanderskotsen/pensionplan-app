@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Бета ФінВича: заявка</title>
+<meta name="description" content="Заявка в закрите тестування ФінВича: облік витрат і живий дзвінок Шішовичу.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E0F12">
+<meta property="og:title" content="Бета ФінВича: заявка">
+<meta property="og:description" content="Шукаємо перших тестувальників. Подзвони Шішовичу, наведи камеру на цінник, і він скаже, чи вистачить.">
+<meta property="og:image" content="https://finvych.com/img/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#0E0F12;color:#F4F5F7;font:400 17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:#FFD86B}.w{max-width:560px;margin:0 auto;padding:0 20px}
+header{padding:18px 0 6px}header a{color:#F4F5F7;text-decoration:none;font-weight:700;font-size:18px}
+h1{font-size:30px;line-height:1.15;margin:18px 0 10px;letter-spacing:-.02em}h1 span{color:#FFC93C}
+.lead{color:#B4B9C2;margin:0 0 22px}
+.what{background:#171A20;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:16px 18px;margin:0 0 22px}
+.what ul{margin:6px 0 0;padding-left:20px;color:#B4B9C2}.what li{margin:4px 0}.what b{color:#F4F5F7}
+form{display:grid;gap:18px;margin-bottom:40px}
+label.q{display:block;font-weight:600;margin-bottom:8px}label.q small{color:#7E848F;font-weight:400}
+input[type=text],textarea{width:100%;background:#171A20;border:1px solid rgba(255,255,255,.14);border-radius:14px;color:#F4F5F7;font:inherit;padding:13px 14px;outline:none}
+input[type=text]:focus,textarea:focus{border-color:#FFC93C}textarea{min-height:90px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:10px 14px;border-radius:999px;background:#171A20;border:1px solid rgba(255,255,255,.14);color:#B4B9C2;cursor:pointer;user-select:none;min-height:44px;line-height:22px}
+.chips input:checked+span{background:#FFC93C;border-color:#FFC93C;color:#111;font-weight:600}
+.chips input:focus-visible+span{outline:2px solid #FFD86B;outline-offset:2px}
+.ok{display:flex;gap:10px;align-items:flex-start;color:#B4B9C2;font-size:15px}.ok input{width:22px;height:22px;margin-top:1px;accent-color:#FFC93C;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button{background:#FFC93C;color:#111;border:0;border-radius:999px;font:600 17px system-ui,-apple-system,sans-serif;min-height:54px;cursor:pointer}
+button[disabled]{opacity:.6}
+.err{color:#ff8a7a;font-size:15px;min-height:1px}
+.done{display:none;background:#171A20;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px 18px;margin:10px 0 40px}
+.done h2{margin:0 0 8px;font-size:24px}.done p{color:#B4B9C2;margin:0}
+footer{color:#7E848F;font-size:14px;padding:0 0 30px}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="../">ФінВич</a></div></header>
+<main class="w">
+<h1>Стань першим, хто <span>подзвонить Шішовичу</span></h1>
+<p class="lead">Набираємо невелику закриту групу тестувальників на iPhone. Заповни заявку за хвилину: якщо тебе оберемо, напишемо й надішлемо запрошення.</p>
+<div class="what"><b>Що буде в беті</b><ul>
+<li>облік витрат текстом, голосом, фото чека;</li>
+<li>живий дзвінок Шішовичу і камера в магазині: наводиш на цінник, він каже, чи вистачить;</li>
+<li>до кінця грудня всі можливості безкоштовно.</li></ul></div>
+<form id="f" novalidate>
+ <div><label class="q" for="name">Як тебе звати</label><input type="text" id="name" name="name" maxlength="60" autocomplete="given-name" required></div>
+ <div><label class="q" for="contact">Telegram або телефон <small>(щоб написати тобі)</small></label><input type="text" id="contact" name="contact" maxlength="80" placeholder="@нік або +380…" autocomplete="tel" required></div>
+ <div><label class="q">Скільки тобі років</label><div class="chips" role="radiogroup">
+  <label><input type="radio" name="age" value="16-24"><span>16–24</span></label><label><input type="radio" name="age" value="25-34"><span>25–34</span></label>
+  <label><input type="radio" name="age" value="35-44"><span>35–44</span></label><label><input type="radio" name="age" value="45+"><span>45+</span></label></div></div>
+ <div><label class="q">Який у тебе телефон</label><div class="chips" role="radiogroup">
+  <label><input type="radio" name="phone_os" value="iphone"><span>iPhone</span></label><label><input type="radio" name="phone_os" value="android"><span>Android</span></label></div>
+  <p id="andr" class="err" style="color:#7E848F;display:none">Зараз тестуємо на iPhone. Заявку збережемо, і для Android напишемо, щойно буде.</p></div>
+ <div><label class="q" for="city">Місто <small>(необов'язково)</small></label><input type="text" id="city" name="city" maxlength="60"></div>
+ <div><label class="q">Як зараз ведеш облік витрат</label><div class="chips" role="radiogroup">
+  <label><input type="radio" name="tracking" value="none"><span>Ніяк</span></label><label><input type="radio" name="tracking" value="head"><span>У голові</span></label>
+  <label><input type="radio" name="tracking" value="notes"><span>Нотатки чи Excel</span></label><label><input type="radio" name="tracking" value="app"><span>Інший застосунок</span></label>
+  <label><input type="radio" name="tracking" value="bank"><span>Дивлюсь у банку</span></label></div></div>
+ <div><label class="q">Що найцікавіше спробувати <small>(можна кілька)</small></label><div class="chips">
+  <label><input type="checkbox" name="interest" value="track"><span>Облік</span></label><label><input type="checkbox" name="interest" value="chat"><span>Шішович у чаті</span></label>
+  <label><input type="checkbox" name="interest" value="call"><span>Дзвінок</span></label><label><input type="checkbox" name="interest" value="camera"><span>Камера в магазині</span></label>
+  <label><input type="checkbox" name="interest" value="save"><span>Накопичення</span></label></div></div>
+ <div><label class="q" for="why">Чому хочеш у бету <small>(необов'язково)</small></label><textarea id="why" name="why" maxlength="500"></textarea></div>
+ <div class="hp" aria-hidden="true"><label>Сайт<input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
+ <label class="ok"><input type="checkbox" name="consent" id="consent"><span>Погоджуюсь, що ці дані використають лише для відбору в бету і щоб зі мною зв'язатися (<a href="../privacy/">політика конфіденційності</a>). Після бети їх видалимо.</span></label>
+ <p class="err" id="err" role="alert"></p>
+ <button type="submit" id="go">Надіслати заявку</button>
+</form>
+<div class="done" id="done" role="status"><h2>Заявку отримали 🙌</h2><p>Якщо тебе оберемо в першу групу, напишемо найближчими днями й надішлемо запрошення в TestFlight. Дякуємо!</p></div>
+</main>
+<footer><div class="w">ФінВич · <a href="mailto:hello@finvych.com">hello@finvych.com</a></div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},API="https://finplan-staging.57.129.193.181.sslip.io/api/app/beta_apply",f=$('f'),err=document.getElementById('err'),go=document.getElementById('go');
+var src=(new URLSearchParams(location.search).get('s')||new URLSearchParams(location.search).get('utm_source')||'').slice(0,40);
+f.addEventListener('change',function(){document.getElementById('andr').style.display=(v('phone_os')==='android')?'block':'none'});
+function v(n){var e=f.querySelector('[name="'+n+'"]:checked');return e?e.value:''}
+f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';
+ var d={name:$('name').value.trim(),contact:$('contact').value.trim(),age:v('age'),phone_os:v('phone_os'),city:$('city').value.trim(),
+  tracking:v('tracking'),interest:[].map.call(f.querySelectorAll('[name=interest]:checked'),function(x){return x.value}),
+  why:$('why').value.trim(),consent:$('consent').checked,site:f.querySelector('[name=site]').value,src:src};
+ if(!d.name)return fail('Напиши, як тебе звати',$('name'));
+ if(d.contact.length<3)return fail('Залиш Telegram або телефон, щоб ми могли написати',$('contact'));
+ if(!d.age)return fail('Обери вік');if(!d.phone_os)return fail('Обери, який у тебе телефон');
+ if(!d.consent)return fail('Постав галочку згоди внизу',$('consent'));
+ go.disabled=true;go.textContent='Надсилаю…';
+ fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return[r.status,j]})})
+ .then(function(x){if(x[1]&&x[1].ok){f.style.display='none';document.getElementById('done').style.display='block';window.scrollTo(0,0);return}
+  fail(x[0]===429?'Забагато заявок з цієї мережі. Спробуй за годину':'Не вийшло надіслати. Перевір поля і спробуй ще раз')})
+ .catch(function(){fail('Немає зв\'язку. Спробуй ще раз')})});
+function fail(t,el){err.textContent=t;go.disabled=false;go.textContent='Надіслати заявку';if(el&&el.focus)el.focus()}
+})();
+</script>
+</body>
+</html>
